@@ -1,0 +1,36 @@
+{
+	"nodes":[
+		{"id":"d03496ba96e31198","type":"group","x":-3160,"y":-2000,"width":2800,"height":1700,"color":"3","label":"Construções de referencia"},
+		{"id":"cc408079de4dab37","type":"group","x":240,"y":-1040,"width":1820,"height":1040,"color":"4","label":"Estilo do hambiente"},
+		{"id":"f8459865876d40d5","type":"group","x":2540,"y":-2300,"width":1198,"height":940,"color":"5","label":"Estilo de personagens"},
+		{"id":"4bc6a883a58da6cf","type":"group","x":240,"y":-1920,"width":1846,"height":600,"color":"6","label":"Exploração horizontal"},
+		{"id":"4f534cda32918c43","type":"group","x":2400,"y":-1040,"width":760,"height":961,"color":"1","label":"Comunicação"},
+		{"id":"3d12195568241c3c","type":"file","file":"imagens/Pasted image 20261228171634.png","x":2559,"y":-1901,"width":561,"height":521},
+		{"id":"385d2edc938c7f99","type":"file","file":"imagens/Pasted image 20261228172257.png","x":2559,"y":-2280,"width":693,"height":321},
+		{"id":"5e2edfc858b34450","type":"file","file":"imagens/Pasted image 20261228165635.png","x":-2320,"y":-1419,"width":791,"height":526},
+		{"id":"71684ed231929918","type":"file","file":"imagens/Pasted image 20261228165646.png","x":-2320,"y":-840,"width":935,"height":526},
+		{"id":"ad1a28477523a685","type":"file","file":"imagens/Pasted image 20261228165605.png","x":-3146,"y":-1424,"width":789,"height":526},
+		{"id":"397cfd9ca7738659","type":"file","file":"imagens/Pasted image 20261228165702.png","x":-3123,"y":-1981,"width":762,"height":508},
+		{"id":"790d81bc73a8306a","type":"file","file":"imagens/Pasted image 20261228170336.png","x":-3144,"y":-840,"width":786,"height":524},
+		{"id":"6d928c324b58a0b1","type":"file","file":"imagens/Pasted image 20261228171651.png","x":3160,"y":-1901,"width":557,"height":521},
+		{"id":"5f22b59b3b48bfc4","type":"file","file":"imagens/Pasted image 20261228160300.png","x":2436,"y":-979,"width":701,"height":396},
+		{"id":"a7dce3fd1f89d218","type":"file","file":"imagens/Pasted image 20261228160312.png","x":2436,"y":-499,"width":701,"height":394},
+		{"id":"a8721f965b9a49db","type":"file","file":"imagens/Pasted image 20261228152442.png","x":1212,"y":-1840,"width":848,"height":477,"color":"6"},
+		{"id":"75c4a8f068f9c252","type":"file","file":"imagens/Pasted image 20261228152408.png","x":254,"y":-1840,"width":850,"height":477,"color":"6"},
+		{"id":"92a0922eb75ac3a9","type":"file","file":"imagens/Pasted image 20261228171048.png","x":-1497,"y":-1958,"width":769,"height":485},
+		{"id":"262f51cfabdc46b9","type":"file","file":"imagens/Pasted image 20261228165717.png","x":-2294,"y":-1983,"width":765,"height":510},
+		{"id":"067718a4a9ea0bb6","type":"file","file":"imagens/Pasted image 20261228170536.png","x":-1346,"y":-840,"width":789,"height":526},
+		{"id":"906827fd115c00ca","type":"file","file":"imagens/Pasted image 20261228172826.png","x":332,"y":-3160,"width":694,"height":694},
+		{"id":"8706ea6450bdeb49","type":"file","file":"imagens/Pasted image 20261228155646.png","x":266,"y":-1019,"width":851,"height":479},
+		{"id":"1ca0b1f329dfe5cf","type":"file","file":"imagens/Pasted image 20261228165854.png","x":-1497,"y":-1419,"width":793,"height":526},
+		{"id":"0bb342874e4335be","type":"file","file":"imagens/Pasted image 20261228172144.png","x":1150,"y":-923,"width":840,"height":383},
+		{"id":"5014cf5d81620ce8","type":"file","file":"imagens/Pasted image 20261228172500.png","x":1150,"y":-500,"width":841,"height":473},
+		{"id":"c1ad01fc87a578c5","type":"file","file":"imagens/Pasted image 20261228161210.png","x":266,"y":-500,"width":851,"height":479},
+		{"id":"49fc62381947dc43","type":"file","file":"imagens/Pasted image 20261228170808.png","x":-677,"y":-1958,"width":299,"height":482}
+	],
+	"edges":[],
+	"metadata":{
+		"version":"1.0-1.0",
+		"frontmatter":{}
+	}
+}

@@ -1,0 +1,58 @@
+{
+  "collapse-filter": true,
+  "search": "- path:Templates  -path:Cale -path:Mundo-D&D/Sessões  ",
+  "showTags": false,
+  "showAttachments": false,
+  "hideUnresolved": true,
+  "showOrphans": true,
+  "collapse-color-groups": true,
+  "colorGroups": [
+    {
+      "query": "tag:#Cidade  ",
+      "color": {
+        "a": 1,
+        "rgb": 8699607
+      }
+    },
+    {
+      "query": "tag:#npc  ",
+      "color": {
+        "a": 1,
+        "rgb": 16371062
+      }
+    },
+    {
+      "query": "tag:#grupos  ",
+      "color": {
+        "a": 1,
+        "rgb": 13049631
+      }
+    },
+    {
+      "query": "tag:#região  ",
+      "color": {
+        "a": 1,
+        "rgb": 9838519
+      }
+    },
+    {
+      "query": "tag:#masmorras",
+      "color": {
+        "a": 1,
+        "rgb": 5431413
+      }
+    }
+  ],
+  "collapse-display": true,
+  "showArrow": false,
+  "textFadeMultiplier": 0,
+  "nodeSizeMultiplier": 1,
+  "lineSizeMultiplier": 1,
+  "collapse-forces": true,
+  "centerStrength": 0.250614975892945,
+  "repelStrength": 13.0018568186507,
+  "linkStrength": 0.80478205254354,
+  "linkDistance": 175,
+  "scale": 0.146894396247235,
+  "close": true
+}

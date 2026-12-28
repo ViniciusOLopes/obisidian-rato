@@ -1,0 +1,47 @@
+{
+  "settings": {
+    "migrated": 6,
+    "iconPacksPath": ".obsidian/icons",
+    "fontSize": 16,
+    "emojiStyle": "twemoji",
+    "iconColor": null,
+    "recentlyUsedIcons": [
+      "TiUsersGroup",
+      "LiAlarmClockOff",
+      "LiTimer",
+      "LiMountain",
+      "LiMap"
+    ],
+    "recentlyUsedIconsSize": 5,
+    "rules": [],
+    "extraMargin": {
+      "top": 0,
+      "right": 4,
+      "bottom": 0,
+      "left": 0
+    },
+    "iconInTabsEnabled": true,
+    "iconInTitleEnabled": false,
+    "iconInTitlePosition": "above",
+    "iconInFrontmatterEnabled": false,
+    "iconInFrontmatterFieldName": "icon",
+    "iconColorInFrontmatterFieldName": "iconColor",
+    "iconsBackgroundCheckEnabled": false,
+    "iconsInNotesEnabled": true,
+    "iconsInLinksEnabled": true,
+    "iconIdentifier": ":",
+    "lucideIconPackType": "native",
+    "debugMode": false,
+    "useInternalPlugins": false
+  },
+  "Pesquisas/CPA_Pesquisa.md": "LiSearch",
+  "Templates": "TiTemplate",
+  "Calendário": "LiCalendar1",
+  "Mundo-D&D": "LiMap",
+  "Mundo-D&D/Cidades": "LiCastle",
+  "Mundo-D&D/NPC's importantes": "LiPersonStanding",
+  "Mundo-D&D/Sessões": "LiTimer",
+  "Mundo-D&D/masmorras e cavernas": "LiMountain",
+  "Mundo-D&D/Região": "TiWorld",
+  "Mundo-D&D/Grupos": "TiUsersGroup"
+}
