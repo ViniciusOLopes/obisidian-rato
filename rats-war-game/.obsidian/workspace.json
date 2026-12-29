@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Pontos importantes.md",
+                "file": "Jogo_do_Rato_Base_v0.1.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,19 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "Pontos importantes"
-            }
-          },
-          {
-            "id": "0920aebffee49f5c",
-            "type": "leaf",
-            "state": {
-              "type": "image",
-              "state": {
-                "file": "imagens/Pasted image 20261228155646.png"
-              },
-              "icon": "lucide-image",
-              "title": "Pasted image 20261228155646"
+              "title": "Jogo_do_Rato_Base_v0.1"
             }
           },
           {
@@ -44,34 +32,39 @@
               "state": {
                 "file": "brain-storme.canvas",
                 "viewState": {
-                  "x": 878.7040217391303,
-                  "y": -2180.744266304347,
-                  "zoom": -1.8439758862664135
-                }
-              },
-              "icon": "lucide-layout-dashboard",
-              "title": "brain-storme"
-            }
-          },
-          {
-            "id": "72950ee34c96f2f3",
-            "type": "leaf",
-            "state": {
-              "type": "canvas",
-              "state": {
-                "file": "brain-storme.canvas",
-                "viewState": {
-                  "x": 882.7737899188965,
-                  "y": -16.79746792523855,
-                  "zoom": -1.1439758862664138
+                  "x": 2779.1571020245,
+                  "y": -1123.357416246519,
+                  "zoom": -2.057097167381671
                 }
               },
               "icon": "lucide-layout-dashboard",
               "title": "brain-storme"
             }
           }
-        ],
-        "currentTab": 3
+        ]
+      },
+      {
+        "id": "9a99290fcf59482a",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "2b3b1198c15459df",
+            "type": "leaf",
+            "state": {
+              "type": "canvas",
+              "state": {
+                "file": "brain-storme.canvas",
+                "viewState": {
+                  "x": 3617.3801966269552,
+                  "y": -538.283620988379,
+                  "zoom": -2.5999999999999996
+                }
+              },
+              "icon": "lucide-layout-dashboard",
+              "title": "brain-storme"
+            }
+          }
+        ]
       }
     ],
     "direction": "vertical"
@@ -151,7 +144,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 200
+    "width": 250.5
   },
   "right": {
     "id": "7379f1d91470f6a9",
@@ -302,27 +295,32 @@
       "iconic:Open rulebook": false
     }
   },
-  "active": "72950ee34c96f2f3",
+  "active": "2b3b1198c15459df",
   "lastOpenFiles": [
-    "Pasted image 20261228190339.png",
-    "Pasted image 20261228190320.png",
-    "Itens do protagonista.md",
-    "Trajes expecíficos.md",
+    "Pasted image 20261229121247.png",
+    "Família Ponta-Firme.md",
+    "Pasted image 20261229121032.png",
     "brain-storme.canvas",
-    "Sem título",
-    "imagens/Pasted image 20261228152408.png",
-    "imagens",
-    "imagens/Pasted image 20261228172826.png",
-    "imagens/Pasted image 20261228172500.png",
-    "imagens/Pasted image 20261228172257.png",
+    "GAIA.md",
+    "imagens/tenor.gif",
+    "Jogo_do_Rato_Base_v0.1.md",
+    "imagens/zelda-by-max-sword.gif",
     "Mini mundos.md",
-    "Historia protagonista.md",
-    "imagens/Pasted image 20261228170925.png",
-    "imagens/Pasted image 20261228171634.png",
-    "imagens/Pasted image 20261228171651.png",
-    "imagens/Pasted image 20261228172144.png",
+    "Mistérios.md",
+    "imagens/Pasted image 20261229104033.png",
+    "imagens/Pasted image 20261229104543.png",
+    "Pip Ponta-Firme.md",
+    "Itens do protagonista.md",
+    "imagens/Pasted image 20261229104047.png",
+    "imagens/Pasted image 20261229102640.png",
+    "imagens/Pasted image 20261229102624.png",
+    "imagens/minathehollower_mina_hammer.gif",
+    "imagens/minathehollower_mina_buster.gif",
     "Pontos importantes.md",
-    "Pasted image 20261228172302.png",
+    "Capital.md",
+    "Trajes expecíficos.md",
+    "Sem título",
+    "imagens",
     "Bem-vindo.md",
     "Ideias para o jogo com esse sistema de magias.md",
     "Funcionamento da magia.md",
@@ -340,11 +338,6 @@
     "Mundo-D&D/NPC's importantes/Mãe Raiz.md",
     "Mundo-D&D/NPC's importantes/Sildar Hallwinter.md",
     "Mundo-D&D/masmorras e cavernas/Caverna da Onda Ecoante.md",
-    "Mundo-D&D/Grupos/Marcarubras.md",
-    "Mundo-D&D/NPC's importantes/Iarno Albrek.md",
-    "Caverna Onda do Eco.md",
-    "GUndremPode p.md",
-    "Caverna Onda Eco.md",
     "Mundo-D&D/Grupos",
     "Mundo-D&D/Sessões/aventura-mãe-raiz.canvas",
     "Mundo-D&D/Região",

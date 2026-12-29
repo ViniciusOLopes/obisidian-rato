@@ -1,6 +1,7 @@
-[[Grappling Hook]]
-[[Pistola]]
-[[Arco]]
+[[Grappling Hook]]:
+[[Pistola]]:
+[[Arco]]:
+[[Funda]]:
 [[Marreta]]
 [[Gancho de escalada]]
 [[Bombas explosivas]]

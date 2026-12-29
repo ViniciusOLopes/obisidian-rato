@@ -1,1 +1,0 @@
-Ele é filho de fazendeiro mas é caçador possui muita habilidade em caça e rastreamento e furtividade.

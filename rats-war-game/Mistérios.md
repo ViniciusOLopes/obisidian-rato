@@ -1,0 +1,1 @@
+- Exitencia de uma empresa tipo a que cuida dos SCP
