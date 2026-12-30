@@ -4,16 +4,33 @@
     "type": "split",
     "children": [
       {
-        "id": "029974bcec8ccb7c",
+        "id": "5f495073ec20b789",
         "type": "tabs",
         "children": [
           {
-            "id": "aafdb12a23541621",
+            "id": "6e073fb7660914b0",
+            "type": "leaf",
+            "state": {
+              "type": "canvas",
+              "state": {
+                "file": "Linha do tempo.canvas",
+                "viewState": {
+                  "x": -1792.92190834906,
+                  "y": -1018.4865167743816,
+                  "zoom": -0.9999999999999999
+                }
+              },
+              "icon": "lucide-layout-dashboard",
+              "title": "Linha do tempo"
+            }
+          },
+          {
+            "id": "2164878a9357d2a2",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Jogo_do_Rato_Base_v0.1.md",
+                "file": "Personagens Importântes.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,50 +38,11 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "Jogo_do_Rato_Base_v0.1"
-            }
-          },
-          {
-            "id": "1b5eb5f1d8b12a2f",
-            "type": "leaf",
-            "state": {
-              "type": "canvas",
-              "state": {
-                "file": "brain-storme.canvas",
-                "viewState": {
-                  "x": 2779.1571020245,
-                  "y": -1123.357416246519,
-                  "zoom": -2.057097167381671
-                }
-              },
-              "icon": "lucide-layout-dashboard",
-              "title": "brain-storme"
+              "title": "Personagens Importântes"
             }
           }
-        ]
-      },
-      {
-        "id": "9a99290fcf59482a",
-        "type": "tabs",
-        "children": [
-          {
-            "id": "2b3b1198c15459df",
-            "type": "leaf",
-            "state": {
-              "type": "canvas",
-              "state": {
-                "file": "brain-storme.canvas",
-                "viewState": {
-                  "x": 3617.3801966269552,
-                  "y": -538.283620988379,
-                  "zoom": -2.5999999999999996
-                }
-              },
-              "icon": "lucide-layout-dashboard",
-              "title": "brain-storme"
-            }
-          }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -144,7 +122,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 250.5
+    "width": 200
   },
   "right": {
     "id": "7379f1d91470f6a9",
@@ -295,27 +273,31 @@
       "iconic:Open rulebook": false
     }
   },
-  "active": "2b3b1198c15459df",
+  "active": "2164878a9357d2a2",
   "lastOpenFiles": [
-    "Pasted image 20261229121247.png",
-    "Família Ponta-Firme.md",
-    "Pasted image 20261229121032.png",
+    "Lord Rospun Pata-de-Aço.md",
+    "Personagens Importântes.md",
+    "Linha do tempo.canvas",
     "brain-storme.canvas",
     "GAIA.md",
-    "imagens/tenor.gif",
-    "Jogo_do_Rato_Base_v0.1.md",
-    "imagens/zelda-by-max-sword.gif",
-    "Mini mundos.md",
     "Mistérios.md",
-    "imagens/Pasted image 20261229104033.png",
+    "Sem título.base",
+    "Linha do tempo da história.md",
+    "Mini mundos.md",
+    "imagens/Pasted image 20261229121247.png",
     "imagens/Pasted image 20261229104543.png",
+    "imagens/minathehollower_mina_buster.gif",
+    "Família Ponta-Firme.md",
+    "imagens/Pasted image 20261230074653.png",
+    "imagens/Pasted image 20261230073251.png",
+    "Jogo_do_Rato_Base_v0.1.md",
     "Pip Ponta-Firme.md",
     "Itens do protagonista.md",
+    "Pasted image 20261229121032.png",
+    "imagens/tenor.gif",
+    "imagens/zelda-by-max-sword.gif",
+    "imagens/Pasted image 20261229104033.png",
     "imagens/Pasted image 20261229104047.png",
-    "imagens/Pasted image 20261229102640.png",
-    "imagens/Pasted image 20261229102624.png",
-    "imagens/minathehollower_mina_hammer.gif",
-    "imagens/minathehollower_mina_buster.gif",
     "Pontos importantes.md",
     "Capital.md",
     "Trajes expecíficos.md",
@@ -336,8 +318,6 @@
     "Mundo-D&D/NPC's importantes/Aranha Negra.md",
     "Mundo-D&D/NPC's importantes/Gundrem Busca-pedra.md",
     "Mundo-D&D/NPC's importantes/Mãe Raiz.md",
-    "Mundo-D&D/NPC's importantes/Sildar Hallwinter.md",
-    "Mundo-D&D/masmorras e cavernas/Caverna da Onda Ecoante.md",
     "Mundo-D&D/Grupos",
     "Mundo-D&D/Sessões/aventura-mãe-raiz.canvas",
     "Mundo-D&D/Região",
@@ -345,7 +325,6 @@
     "Mundo-D&D/masmorras e cavernas",
     "Mundo-D&D/Sessões",
     "Mundo-D&D",
-    "Sem título.base",
     "Templates"
   ]
 }
