@@ -11,17 +11,17 @@
             "id": "6e073fb7660914b0",
             "type": "leaf",
             "state": {
-              "type": "canvas",
+              "type": "markdown",
               "state": {
-                "file": "Linha do tempo.canvas",
-                "viewState": {
-                  "x": -1792.92190834906,
-                  "y": -1018.4865167743816,
-                  "zoom": -0.9999999999999999
-                }
+                "file": "Mini mundos.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
-              "icon": "lucide-layout-dashboard",
-              "title": "Linha do tempo"
+              "icon": "lucide-file",
+              "title": "Mini mundos"
             }
           },
           {
@@ -30,7 +30,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Personagens Importântes.md",
+                "file": "Pontos importantes.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -38,11 +38,10 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "Personagens Importântes"
+              "title": "Pontos importantes"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -273,32 +272,32 @@
       "iconic:Open rulebook": false
     }
   },
-  "active": "2164878a9357d2a2",
+  "active": "6e073fb7660914b0",
   "lastOpenFiles": [
-    "Lord Rospun Pata-de-Aço.md",
-    "Personagens Importântes.md",
-    "Linha do tempo.canvas",
-    "brain-storme.canvas",
-    "GAIA.md",
     "Mistérios.md",
+    "Personagens Importântes.md",
+    "Mini mundos.md",
+    "Linha do tempo.canvas",
+    "Pontos importantes.md",
+    "Pip Ponta-Firme.md",
+    "brain-storme.canvas",
+    "Família Ponta-Firme.md",
+    "GAIA.md",
+    "Itens do protagonista.md",
+    "Jogo_do_Rato_Base_v0.1.md",
+    "Lord Rospun Pata-de-Aço.md",
     "Sem título.base",
     "Linha do tempo da história.md",
-    "Mini mundos.md",
     "imagens/Pasted image 20261229121247.png",
     "imagens/Pasted image 20261229104543.png",
     "imagens/minathehollower_mina_buster.gif",
-    "Família Ponta-Firme.md",
     "imagens/Pasted image 20261230074653.png",
     "imagens/Pasted image 20261230073251.png",
-    "Jogo_do_Rato_Base_v0.1.md",
-    "Pip Ponta-Firme.md",
-    "Itens do protagonista.md",
     "Pasted image 20261229121032.png",
     "imagens/tenor.gif",
     "imagens/zelda-by-max-sword.gif",
     "imagens/Pasted image 20261229104033.png",
     "imagens/Pasted image 20261229104047.png",
-    "Pontos importantes.md",
     "Capital.md",
     "Trajes expecíficos.md",
     "Sem título",
@@ -317,7 +316,6 @@
     "Mundo-D&D/NPC's importantes/Alduin Hendal.md",
     "Mundo-D&D/NPC's importantes/Aranha Negra.md",
     "Mundo-D&D/NPC's importantes/Gundrem Busca-pedra.md",
-    "Mundo-D&D/NPC's importantes/Mãe Raiz.md",
     "Mundo-D&D/Grupos",
     "Mundo-D&D/Sessões/aventura-mãe-raiz.canvas",
     "Mundo-D&D/Região",
